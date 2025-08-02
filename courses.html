@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Courses</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Courses</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main class="container courses">
+      <h2>Course List</h2>
+      <div id="course-list" class="course-list"></div>
+      <h3>Add a New Course</h3>
+      <input type="text" id="new-course-title" placeholder="Course title" />
+      <input
+        type="number"
+        id="new-course-grade"
+        placeholder="Grade level (10 or 11)"
+      />
+      <button id="add-course-btn" class="btn">Add Course</button>
+      <div>
+        <button data-grade="10" class="btn small filter-btn">Grade 10</button>
+        <button data-grade="11" class="btn small filter-btn">Grade 11</button>
+        <button data-grade="all" class="btn small filter-btn">Show All</button>
+      </div>
+    </main>
+  </body>
+</html>

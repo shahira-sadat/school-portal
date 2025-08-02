@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Student Profile</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main class="container profile">
+      <img
+        src="https://i.pinimg.com/736x/7b/05/51/7b0551406cd7936252123558aacc9191.jpg"
+        alt="Student photo"
+        class="profile-img"
+      />
+      <h2 id="student-name">Amina</h2>
+      <p>Age: <span id="age">16</span> | Grade: <span id="grade">10</span></p>
+      <p>Status: <span id="status-text">Active</span></p>
+      <div>
+        <button id="show-email" class="btn small">Show Email</button>
+        <button id="show-phone" class="btn small">Show Phone</button>
+        <button id="hide-contact" class="btn small">Hide Contact Info</button>
+        <p id="contact-info"></p>
+      </div>
+      <div>
+        <input
+          type="text"
+          id="new-status"
+          placeholder="New status (e.g. Suspended)"
+        />
+        <button id="update-status-btn" class="btn small">Update Status</button>
+      </div>
+    </main>
+  </body>
+</html>
